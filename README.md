@@ -2,11 +2,11 @@
 
 <p align="center">
   <b>Liquid Glass Aesthetics × Real-Time WebGL2 Water Ripples × Native iOS AVAudioEngine DSP Music Player</b><br/>
-  <sub>液态玻璃视觉 × 实时水波纹交互 × 原生音频引擎的 iOS 音乐播放器 · Apple App 备案中，即将上架 App Store。</sub>
+  <sub>液态玻璃视觉 × 实时水波纹交互 × 原生音频引擎的 iOS 音乐播放器 · Apple App 已备案，上架中。</sub>
 </p>
 
 <p align="center">
-  <img alt="App Store Coming Soon" src="https://img.shields.io/badge/App%20Store-Filing%20in%20Progress%20%7C%20%E5%A4%87%E6%A1%88%E4%B8%AD%E5%8D%B3%E5%B0%86%E4%B8%8A%E6%9E%B6-10B981?style=for-the-badge&logo=appstore&logoColor=white">
+  <img alt="App Store Launching" src="https://img.shields.io/badge/App%20Store-Filing%20Approved%20%7C%20%E5%B7%B2%E5%A4%87%E6%A1%88%E4%B8%8A%E6%9E%B6%E4%B8%AD-10B981?style=for-the-badge&logo=appstore&logoColor=white">
   <img alt="Platform" src="https://img.shields.io/badge/Platform-iOS%2017%2B-000000?style=for-the-badge&logo=apple">
   <img alt="Swift" src="https://img.shields.io/badge/Swift-5.0-F05138?style=for-the-badge&logo=swift&logoColor=white">
   <img alt="Render" src="https://img.shields.io/badge/Render-WebGL2%20%2F%20GLSL-007ACC?style=for-the-badge">
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/liquidecho_hero.jpg" alt="LiquidEcho — Liquid Glass Water Ripple Showcase" width="100%" />
+  <img src="./assets/liquidecho_hero_v2.jpg" alt="LiquidEcho — Liquid Glass Water Ripple Showcase" width="100%" />
 </p>
 
 ---
@@ -34,7 +34,7 @@
 
 Designed with a strict **Local-First, Privacy-First** philosophy — **no account, no login, no tracking** — it seamlessly imports both your **Apple Music library** and **local lossless audio (`FLAC` / `WAV` / `MP3` / `M4A` / `AAC`)**, powered by a native `AVAudioEngine` real-time DSP pipeline.
 
-> **Status**: Private TestFlight Beta · **Apple App Store ICP filing is in progress — launching soon on the App Store.** *(This repository is a product showcase only; source code is proprietary and not published.)*
+> **Status**: Private TestFlight Beta · **Apple App Store ICP filing is approved — currently launching on the App Store.** *(This repository is a product showcase only; source code is proprietary and not published.)*
 
 ### ✨ Key Features
 
@@ -61,7 +61,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 
 **水境音乐（LiquidEcho）** 是一款专为 iOS 设计的本地与资料库音乐播放器。它融合了 **Apple Liquid Glass（液态玻璃）** 设计语言与 **WebGL2 实时水波纹折射着色器**，让音乐不仅听得见，还能在指尖触控与频谱律动中呈现出通透的光影涟漪。
 
-应用采用本地优先（Local-First）架构，**无需注册、无需登录**，支持无缝导入 Apple Music 资料库及本地无损音频，并搭载原生 `AVAudioEngine` 实时音频 DSP 音效管线。目前正处于 **Apple App 备案中，即将正式上架 App Store**。
+应用采用本地优先（Local-First）架构，**无需注册、无需登录**，支持无缝导入 Apple Music 资料库及本地无损音频，并搭载原生 `AVAudioEngine` 实时音频 DSP 音效管线。目前已完成 **Apple App 备案，正在上架 App Store**。
 
 ### 🎨 核心特性
 
@@ -104,7 +104,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 | **最低兼容** | iOS 17.0+ |
 
 ### 📦 获取方式
-* **App Store（即将上架）**：目前 **Apple App 备案中**，备案通过后将正式上线 App Store。
+* **App Store（已备案 · 上架中）**：已完成 **Apple App 备案**，目前正在上架 App Store 流程中。
 * **TestFlight 内测**：支持在 App Store 安装 TestFlight 后通过邀请链接抢先体验。
 
 ### 🗺 近期版本演进
