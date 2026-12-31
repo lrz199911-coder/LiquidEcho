@@ -49,21 +49,9 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 
 ## 📸 Visual Gallery · 界面实拍
 
-### 竖屏动态光影与全屏封面水波（Portrait Views）
-
-| 樱花落瓣 · Sakura Ripples | 极光丝绸 · Aurora Silk | 光影烟花 · Caustics Glow |
-| :---: | :---: | :---: |
-| <img src="./assets/preview_sakura.jpg" alt="Sakura Ripples Portrait" width="240" /> | <img src="./assets/preview_aurora.jpg" alt="Aurora Silk Portrait" width="240" /> | <img src="./assets/preview_fireworks.jpg" alt="Caustics Glow Portrait" width="240" /> |
-
-| 全屏纯净封面 · 水波折射 | 全屏纯净封面 · 晶莹水珠 | 全屏纯净封面 · 柔光涟漪 |
-| :---: | :---: | :---: |
-| <img src="./assets/preview_album_ripple.jpg" alt="Full-Bleed Cover Ripple" width="240" /> | <img src="./assets/preview_cover_drop.jpg" alt="Full-Bleed Cover Water Drop" width="240" /> | <img src="./assets/preview_cover_soft.jpg" alt="Full-Bleed Cover Soft Ripples" width="240" /> |
-
-### 横屏液态玻璃分栏（Landscape Split-Glass）
-
-<p align="center">
-  <img src="./assets/preview_landscape.jpg" alt="Landscape Liquid Glass Split View" width="88%" />
-</p>
+| Landscape Split-Glass Refraction (`横屏液态玻璃分栏`) | Full-Bleed Cover Caustics (`全屏封面水波折射`) |
+| :---: | :---: |
+| <img src="./assets/preview_landscape.jpg" alt="Landscape Liquid Glass" width="520" /> | <img src="./assets/preview_album_ripple.jpg" alt="Full-Bleed Album Cover Ripple" width="240" /> |
 
 ---
 
