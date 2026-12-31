@@ -1,4 +1,4 @@
-<h1 align="center">水境音乐 · Glass Player</h1>
+<h1 align="center">水境音乐 · LiquidEcho</h1>
 
 <p align="center">
   <b>Liquid Glass Aesthetics × Real-Time WebGL2 Water Ripples × Native iOS AVAudioEngine DSP Music Player</b><br/>
@@ -21,7 +21,7 @@
 </p>
 
 <p align="center">
-  <img src="./assets/glass_player_hero.jpg" alt="Glass Player — Liquid Glass Water Ripple Showcase" width="100%" />
+  <img src="./assets/liquidecho_hero.jpg" alt="LiquidEcho — Liquid Glass Water Ripple Showcase" width="100%" />
 </p>
 
 ---
@@ -30,7 +30,7 @@
 
 ### Overview
 
-**Glass Player (水境音乐)** is a local-first music player crafted for **iOS 17+**. Blending **Apple Liquid Glass** aesthetics with a **custom WebGL2 / GLSL real-time water-ripple refraction & caustics shader**, Glass Player turns both fingertip gestures and real-time audio drumbeats into luminous ripples gliding across the album surface.
+**LiquidEcho (水境音乐)** is a local-first music player crafted for **iOS 17+**. Blending **Apple Liquid Glass** aesthetics with a **custom WebGL2 / GLSL real-time water-ripple refraction & caustics shader**, LiquidEcho turns both fingertip gestures and real-time audio drumbeats into luminous ripples gliding across the album surface.
 
 Designed with a strict **Local-First, Privacy-First** philosophy — **no account, no login, no tracking** — it seamlessly imports both your **Apple Music library** and **local lossless audio (`FLAC` / `WAV` / `MP3` / `M4A` / `AAC`)**, powered by a native `AVAudioEngine` real-time DSP pipeline.
 
@@ -43,7 +43,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 - **Dual Audio Engine & Native DSP**:
   - Local files run through `AVAudioEngine` with 512-bin real-time FFT spectrum analysis and 4 native DSP presets built from `AVAudioUnitEQ`, `AVAudioUnitDelay`, and `AVAudioUnitReverb`: **Original (auto-bypass)**, **Studio (2.6–6.5 kHz vocal clarity)**, **Concert (spacious hall depth)**, and **3D Surround (Haas micro-delay soundstage widening)**.
   - Apple Music tracks play natively via `MPMusicPlayerController` for full DRM compatibility.
-- **Effortless Library & Lyrics Import**: One-tap Apple Music library import (All / Downloaded / Pick), one-tap third-party local track discovery & deduplication, batch `.lrc` lyrics auto-matching with tap-to-seek, Lock Screen / Dynamic Island controls, `WidgetKit` desktop widget (`GlassPlayerWidget`), and full **简体中文 / English / 日本語** support.
+- **Effortless Library & Lyrics Import**: One-tap Apple Music library import (All / Downloaded / Pick), one-tap third-party local track discovery & deduplication, batch `.lrc` lyrics auto-matching with tap-to-seek, Lock Screen / Dynamic Island controls, `WidgetKit` desktop widget, and full **简体中文 / English / 日本語** support.
 
 ---
 
@@ -59,7 +59,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 
 ### ✨ 项目简介
 
-**水境音乐（Glass Player）** 是一款专为 iOS 设计的本地与资料库音乐播放器。它融合了 **Apple Liquid Glass（液态玻璃）** 设计语言与 **WebGL2 实时水波纹折射着色器**，让音乐不仅听得见，还能在指尖触控与频谱律动中呈现出通透的光影涟漪。
+**水境音乐（LiquidEcho）** 是一款专为 iOS 设计的本地与资料库音乐播放器。它融合了 **Apple Liquid Glass（液态玻璃）** 设计语言与 **WebGL2 实时水波纹折射着色器**，让音乐不仅听得见，还能在指尖触控与频谱律动中呈现出通透的光影涟漪。
 
 应用采用本地优先（Local-First）架构，**无需注册、无需登录**，支持无缝导入 Apple Music 资料库及本地无损音频，并搭载原生 `AVAudioEngine` 实时音频 DSP 音效管线。目前正处于 **Apple App 备案中，即将正式上架 App Store**。
 
@@ -89,7 +89,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 
 #### 4. 系统级体验与隐私
 * **锁屏与灵动岛/控制中心**：支持高清封面显示、后台连续播放与系统播控。
-* **桌面小组件（Widget）**：内置 `GlassPlayerWidget` 扩展，随时查看与控制当前播放状态。
+* **桌面小组件（Widget）**：内置 `WidgetKit` 桌面小组件扩展，随时查看与控制当前播放状态。
 * **隐私友好**：无自建账号体系、无第三方登录，所有播放列表与设置均本地存储。
 * **多语言支持**：完整适配 **简体中文 / English / 日本語**。
 
@@ -100,7 +100,7 @@ Designed with a strict **Local-First, Privacy-First** philosophy — **no accoun
 | **原生容器** | Swift 5.0 / SwiftUI / UIKit (`WKWebView` 桥接) |
 | **音频引擎** | `AVAudioEngine` / `AVAudioUnitEQ` / `AVAudioUnitDelay` / `AVAudioUnitReverb` / `MediaPlayer` |
 | **渲染引擎** | WebGL2 / 自定义 GLSL 片元着色器 / Canvas 频谱绘制 |
-| **系统扩展** | WidgetKit (`GlassPlayerWidget`) |
+| **系统扩展** | WidgetKit 桌面小组件 |
 | **最低兼容** | iOS 17.0+ |
 
 ### 📦 获取方式
